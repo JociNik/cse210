@@ -30,7 +30,18 @@ public class Word
         if (!IsHidden()) { return _text; }
         else
         {
-            return new string('_', _text.Length);
+            char[] displayChar = _text.ToCharArray();
+            for (int i = 0; i < displayChar.Length; i++)
+            {
+                if (char.IsLetter(displayChar[i]))
+                {
+                    displayChar[i] = '_';
+                }
+            }
+
+            string returnString = new string(displayChar);
+
+            return returnString;
         }
     }
 }
