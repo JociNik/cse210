@@ -3,12 +3,14 @@ public class Activity
     private string _name;
     private string _description;
     private int _duration;
+    private int _timesDone;
 
     protected Activity(string name, string description)
     {
         _name = name;
         _description = description;
         _duration = 0;
+        _timesDone = 0;
     }
 
     protected void DisplayStartingMessage()
@@ -32,9 +34,11 @@ public class Activity
     protected void DisplayEndingMessage()
     {
         Console.WriteLine("Well done!!");
+        _timesDone++;
         ShowSpinner();
         Console.WriteLine("");
         Console.WriteLine($"You have completed another {_duration} seconds of the {_name}.");
+        Console.WriteLine($"You have completed the {_name} {_timesDone} times this session!");
         ShowSpinner();
         Console.Clear();
     }
@@ -74,5 +78,10 @@ public class Activity
     protected int GetDuration()
     {
         return _duration;
+    }
+
+    public int GetTimesDone()
+    {
+        return _timesDone;
     }
 }
