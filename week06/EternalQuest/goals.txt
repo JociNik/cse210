@@ -1,0 +1,4 @@
+800
+Wormployee of the Age
+EternalGoal:Study the scriptures,Study at least 10 minutes,50
+ChecklistGoal:Attend the temple,Attend and perform any ordinance,50,500,3,3
